@@ -45,3 +45,5 @@ Custom SYN Flood and SQL Injection rules: [rules/local.rules](rules/local.rules)
 The lab operated in detection and alerting mode with automatic blocking disabled. An alert is an indication for investigation, not confirmation of successful exploitation.
 
 Reference: *Group 02 — Project Report: Snort* (UIT, NT132.O21, 2024). Recreated figures are illustrative.
+
+AI Assistance: AI tools were used to organize repository documentation, making evidence clearer and visualize the lab architecture based on the referenced Snort lab.
